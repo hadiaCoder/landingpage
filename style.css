@@ -1,0 +1,269 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Small */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+/* Medium */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+/* Large */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+/* start header  */
+.header {
+  min-height: 80px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+}
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.header .container nav {
+  justify-content: flex-end;
+}
+.header .container nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+.header .container nav ul li a {
+  text-decoration: none;
+  padding: 10px 20px;
+  background-color: rgb(255, 122, 122);
+  color: #fff;
+  margin-left: 30px;
+}
+@media (max-width: 767px) {
+  .header .container {
+    flex-direction: column;
+  }
+  .header .container nav ul {
+    flex-direction: column;
+    gap: 50px;
+    margin-top: 30px;
+  }
+  .header {
+    height: 100vh;
+  }
+}
+/* end header  */
+/* start hero  */
+.hero {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-color: #eee;
+}
+.hero .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+.hero .container .text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.hero .container .text h2 {
+  color: #000;
+  font-size: 40px;
+  text-align: center;
+}
+.hero .container .text p {
+  color: #777;
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 30px 0;
+}
+.hero .container .text button {
+  display: block;
+  width: fit-content;
+  padding: 15px 30px;
+  border: none;
+  background-color: aqua;
+  color: #fff;
+  margin: 10px auto;
+}
+.hero .container .image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+.hero .container .image img {
+  max-width: 100%;
+}
+@media (max-width: 991px) {
+  .hero .container .image {
+    display: none;
+  }
+  .hero {
+    text-align: center;
+  }
+}
+/* end hero  */
+/* start Features  */
+.Features {
+  background-color: #fff;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.Features .container .compenent {
+  text-align: center;
+}
+.Features .container .compenent h2 {
+  color: black;
+  font-size: 40px;
+}
+.Features .container .compenent p {
+  margin-top: 50px;
+  color: #777;
+  line-height: 1.7;
+}
+.Features .container .features-holder {
+  margin-top: 100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-gap: 20px;
+}
+.Features .container .features-holder .serv {
+  background-color: #eee;
+  transition: 0.3s;
+  padding: 20px;
+  border-radius: 10px;
+}
+.Features .container .features-holder .serv:hover {
+  transform: translateY(-10px);
+}
+.Features .container .features-holder .serv img {
+  max-width: 100%;
+  height: 300px;
+}
+.Features .container .features-holder .serv h3 {
+  margin-top: 20px;
+}
+.Features .container .features-holder .serv p {
+  margin-top: 30px;
+  color: #060606;
+}
+.Features .container .features-holder .serv a {
+  display: block;
+  width: fit-content;
+  padding: 10px 20px;
+  background-color: black;
+  color: #fff;
+  margin: 30px auto;
+  font-weight: bold;
+  text-decoration: none;
+}
+/* end Features  */
+/* start contact  */
+.contact {
+  background-color: #eee;
+  padding: 100px 0;
+}
+
+.contact .container h2 {
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.contact .container form label {
+  margin-top: 10px;
+  display: block;
+}
+.contact .container form button {
+  width: fit-content;
+  display: block;
+  padding: 10px 20px;
+  background-color: rgb(0, 0, 0);
+  color: #fff;
+  margin: 30px auto 30px 0px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact .container form button:hover {
+  color: #000;
+  background-color: #fff;
+}
+/* end contact  */
+/* start footer  */
+/* start footer  */
+.footer {
+  background: linear-gradient(135deg, #000, #111);
+  color: #ccc;
+  text-align: center;
+  padding: 40px 15px;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer p {
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+.footer p span {
+  color: #00aaff;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* خط متدرج علوي */
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #00aaff, transparent);
+}
+
+/* تأثير عند المرور */
+.footer span:hover {
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+/* إضافة لمسة حركة خفيفة */
+.footer {
+  transition: background 0.5s ease;
+}
+.footer:hover {
+  background: linear-gradient(135deg, #111, #000);
+}
+/* end footer  */
+
+/* end footer  */
